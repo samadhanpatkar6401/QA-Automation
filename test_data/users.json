@@ -1,0 +1,10 @@
+{
+  "company1": {
+    "admin": "admin@company1.com",
+    "employee": "user1@company1.com"
+  },
+  "company2": {
+    "admin": "admin@company2.com",
+    "employee": "user1@company2.com"
+  }
+}
